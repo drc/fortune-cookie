@@ -16,7 +16,7 @@
   "dependencies": {
     "@hono/node-server": "^2.1.11",
     "@hono/zod-openapi": "^1.6.3",
-    "@napi-rs/canvas": "^1.2.0",
+    "@napi-rs/canvas": "^1.2.1",
     "@point-of-sale/receipt-printer-encoder": "^4.0.1",
     "@scalar/hono-api-reference": "^0.12.23",
     "@scalar/openapi-to-markdown": "^1.7.11",
