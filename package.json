@@ -20,7 +20,7 @@
     "@point-of-sale/receipt-printer-encoder": "^4.0.1",
     "@scalar/hono-api-reference": "^0.12.23",
     "@scalar/openapi-to-markdown": "^1.7.11",
-    "hono": "^4.13.20",
+    "hono": "^4.13.26",
     "hono-pino": "^0.10.3",
     "http-status-codes": "^2.3.0",
     "pino": "^10.4.0",
